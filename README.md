@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/whenyouhaveafriend.png" width="35">
+  <img src="https://api.visitorbadge.io/api/visitors?path=imveryoverstimulated&label=Buddies+List&labelColor=1c98d0&countColor=1c98d0&style=flat"> 
 
-<!--
-**imveryoverstimulated/imveryoverstimulated** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"> 
+  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/divider.png" width="600" title=online!>
+</p>  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<p align="center"> 
+  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/back2top.png" width="600" title=UP>
+</p>  
