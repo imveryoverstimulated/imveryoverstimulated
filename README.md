@@ -3,7 +3,7 @@
   <img src="https://api.visitorbadge.io/api/visitors?path=imveryoverstimulated&label=Buddies+List&labelColor=1c98d0&countColor=1c98d0&style=flat"> 
 
 <p align="center"> 
-  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/divider.png" width="600" title=hesgoing!>
+  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/divider.png" width="700" title=hesgoing!>
 </p>  
 
 <p align="center"> 
@@ -23,5 +23,5 @@
 </p>
 
 <p align="center"> 
-  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/back2top.png" width="600" title=UP>
+  <img src="https://file.garden/aj7gTjpcZy_DNQpJ/aj%20wolf/back2top.png" width="700" title=UP>
 </p>  
